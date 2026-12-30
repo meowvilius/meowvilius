@@ -4,7 +4,7 @@
 
 Linux, AI, and things built out of curiosity and design.
 
-[portfolio](https://meowvilius.vercel.app/) · [pantheonOS](https://meowvilius.github.io/pantheonOS-site/)
+[portfolio](https://meowvilius.vercel.app/)
 
 </div>
 
